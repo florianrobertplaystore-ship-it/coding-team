@@ -1,0 +1,10 @@
+{
+    "name": "coding_team_container_1.0",
+    "image": "mcr.microsoft.com/devcontainers/python:3.14",
+    "features": {
+        "ghcr.io/devcontainers/features/node:2.1.2": {
+            "version": "lts"
+        },
+        "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+    }
+}
